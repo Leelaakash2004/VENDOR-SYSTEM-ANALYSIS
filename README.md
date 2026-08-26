@@ -1,76 +1,107 @@
-Vendor Performance Analysis
-Project Overview
+# Vendor Performance Analysis
 
-This project focuses on analyzing vendor performance using data analysis, database operations, Python, and Power BI.
+## Project Overview
 
-The project follows a data analysis workflow starting from data ingestion and preparation, followed by exploratory data analysis, vendor-level analysis, and visualization of the final insights.
+This project focuses on analyzing vendor performance using Python, database operations, exploratory data analysis, and Power BI.
 
-Project Objectives
-Analyze vendor performance using available business data
-Prepare and organize data for analysis
-Perform exploratory data analysis to understand the dataset
-Generate vendor-level summaries
-Identify patterns and differences in vendor performance
-Create visualizations and dashboards for better business understanding
-Present the final analysis through a Power BI report
-Project Structure
+The project follows an end-to-end data analytics workflow, starting with data ingestion and preparation, followed by exploratory analysis, vendor-level data summarization, performance analysis, and interactive business reporting.
+
+## Project Objectives
+
+* Analyze vendor performance using transactional and sales-related data
+* Ingest and organize data for analytical use
+* Perform exploratory data analysis to understand the dataset
+* Generate vendor-level summary information
+* Analyze and evaluate vendor performance
+* Identify patterns and insights from vendor-related data
+* Build an interactive Power BI report for business analysis
+* Present the analysis through a structured performance report
+
+## Project Structure
+
+```text id="q7p4jx"
 VENDOR-SYSTEM-ANALYSIS/
 │
 ├── data/
-│   └── Project datasets
+│   └── Project datasets and supporting data
 │
 ├── Exploratory Data Analysis.ipynb
-│   └── Exploratory analysis and data investigation
+│   └── Exploratory data analysis and data investigation
 │
 ├── ingestion_db.py
-│   └── Data ingestion and database-related operations
+│   └── Data ingestion and database operations
 │
 ├── get_vendor_summary.py
 │   └── Generation of vendor-level summary data
+│
+├── vendor_sales_summary.csv
+│   └── Vendor sales summary dataset
 │
 ├── Vendor Performance Analysis.ipynb
 │   └── Detailed vendor performance analysis
 │
 ├── vendor_performance.pbix
-│   └── Power BI dashboard/report
+│   └── Interactive Power BI report
 │
-└── Vendor Performance Report
-    └── Final project report
-Tools & Technologies
-Python
-Pandas
-Jupyter Notebook
-SQL / Database Operations
-Power BI
-Data Analysis & Visualization
-Project Workflow
-1. Data Ingestion
+└── Vendor Performance Report.pdf
+    └── Final vendor performance report
+```
 
-The project begins by ingesting the available data and preparing it for further analysis using Python and database operations.
+## Tools & Technologies
 
-2. Exploratory Data Analysis
+* Python
+* Pandas
+* Jupyter Notebook
+* SQL / Database Operations
+* Power BI
+* Data Cleaning & Transformation
+* Exploratory Data Analysis
+* Data Visualization
 
-The Exploratory Data Analysis.ipynb notebook is used to explore the data, understand its structure, identify patterns, and prepare the data for analysis.
+## Project Workflow
 
-3. Vendor Summary
+### 1. Data Ingestion
 
-The get_vendor_summary.py script is used to generate vendor-level summary information required for the performance analysis.
+The project begins by ingesting the available data and preparing it for further analysis using Python and database-related operations.
 
-4. Vendor Performance Analysis
+The `ingestion_db.py` script supports the data ingestion and database preparation process.
 
-The Vendor Performance Analysis.ipynb notebook performs detailed analysis of vendor performance using the prepared data and generated summaries.
+### 2. Exploratory Data Analysis
 
-5. Dashboard & Reporting
+The `Exploratory Data Analysis.ipynb` notebook is used to explore the available data, understand its structure, examine patterns, and prepare the data for subsequent analysis.
 
-The analyzed results are presented through a Power BI report (vendor_performance.pbix) along with the final Vendor Performance Report.
+### 3. Vendor Summary Generation
 
-Key Deliverables
-Data ingestion pipeline
-Exploratory Data Analysis notebook
-Vendor summary generation script
-Vendor performance analysis notebook
-Interactive Power BI report
-Final vendor performance report
-Purpose
+The `get_vendor_summary.py` script is used to generate vendor-level summary information.
 
-The project demonstrates an end-to-end data analytics workflow, from data ingestion and exploration to analysis, visualization, and business reporting.
+The resulting `vendor_sales_summary.csv` file provides structured vendor summary data that can be used for further analysis.
+
+### 4. Vendor Performance Analysis
+
+The `Vendor Performance Analysis.ipynb` notebook performs detailed analysis of vendor performance using the prepared datasets and vendor-level summaries.
+
+### 5. Power BI Reporting
+
+The processed analytical data is used to create an interactive Power BI report in `vendor_performance.pbix`.
+
+The dashboard provides a visual interface for exploring vendor performance and presenting analytical results.
+
+### 6. Final Reporting
+
+The `Vendor Performance Report.pdf` contains the final report generated from the project analysis and presents the results in a structured format.
+
+## Key Deliverables
+
+* Data ingestion and database preparation
+* Exploratory Data Analysis notebook
+* Vendor summary generation script
+* Vendor sales summary dataset
+* Vendor performance analysis notebook
+* Interactive Power BI report
+* Final vendor performance report
+
+## Purpose
+
+This project demonstrates an end-to-end data analytics workflow, from data ingestion and exploratory analysis to vendor-level analysis, business intelligence reporting, and final presentation of insights.
+
+It showcases the use of Python, data processing, database operations, Jupyter Notebooks, and Power BI to transform raw data into structured analytical information and business reports.
